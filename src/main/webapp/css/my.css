@@ -1,0 +1,26 @@
+th, td {
+    border: 1px solid black;
+    padding: 3px;
+}
+
+/* Encabezado de tabla con fondo verde claro y texto blanco */
+#Table-1 thead th {
+    background-color: #28a745; /* Verde Bootstrap */
+    color: white;
+    padding: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Alternar colores de filas */
+#Table-1 tbody tr:nth-child(even) {
+    background-color: #d4edda;
+}
+#Table-1 tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+/* Color al pasar el mouse */
+#Table-1 tbody tr:hover {
+    background-color: #d0e6f7;
+}
